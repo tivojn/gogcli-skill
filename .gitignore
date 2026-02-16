@@ -1,0 +1,14 @@
+# Local Claude settings
+.claude/
+
+# Playwright MCP logs and screenshots
+.playwright-mcp/
+
+# macOS
+.DS_Store
+
+# Credentials (never commit)
+client_secret*.json
+credentials.json
+*.pem
+*.key

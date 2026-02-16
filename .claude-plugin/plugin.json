@@ -1,0 +1,42 @@
+{
+  "name": "gogcli",
+  "version": "0.9.0",
+  "description": "Google Workspace CLI (Gmail, Calendar, Drive, Contacts, Sheets, Docs, Tasks, Chat, People, Classroom) via gogcli",
+  "author": "steipete",
+  "category": "productivity",
+  "permissions": [
+    "bash",
+    "env-access"
+  ],
+  "triggers": [
+    "gmail",
+    "google mail",
+    "send email",
+    "read email",
+    "calendar",
+    "google calendar",
+    "schedule meeting",
+    "create event",
+    "google drive",
+    "upload file",
+    "google docs",
+    "google sheets",
+    "spreadsheet",
+    "google contacts",
+    "google tasks",
+    "google chat",
+    "gog"
+  ],
+  "capabilities": {
+    "gmail": true,
+    "calendar": true,
+    "drive": true,
+    "contacts": true,
+    "sheets": true,
+    "docs": true,
+    "tasks": true,
+    "chat": true,
+    "people": true,
+    "classroom": true
+  }
+}
